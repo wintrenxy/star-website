@@ -1,24 +1,14 @@
 <script setup lang="ts">
 const teamMembers = [
   {
-    name: '张可心',
+    name: '牛欣雨',
     role: '队长',
-    detail: '活动策划与志愿者协调',
+    detail: '负责后期、外联',
   },
   {
-    name: '刘星辰',
-    role: '内容负责人',
-    detail: '实践记录与手册撰写',
-  },
-  {
-    name: '陈梦瑶',
-    role: '视觉设计',
-    detail: '页面设计与素材制作',
-  },
-  {
-    name: '王启明',
-    role: '陪伴支持',
-    detail: '机构沟通与现场支持',
+    name: '何苗',
+    role: '设计宣传',
+    detail: '负责海报文创设计、推送制作',
   },
 ]
 
@@ -83,6 +73,7 @@ const practiceItems = [
           <p>{{ member.detail }}</p>
         </article>
       </div>
+      <p>联系电话：18560619408</p>
     </section>
 
     <section class="section-block mission-block">
