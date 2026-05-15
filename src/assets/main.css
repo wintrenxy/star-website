@@ -1,0 +1,178 @@
+@import './base.css';
+
+#app {
+  width: min(100%, 1200px);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-weight: normal;
+  font-family: 'Segoe UI', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+  color: #4f3f77;
+  position: relative;
+  z-index: 0;
+}
+
+#app::before {
+  content: '♡';
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  font-size: 1.7rem;
+  color: rgba(240, 215, 255, 0.45);
+  z-index: -1;
+  pointer-events: none;
+}
+
+#app::after {
+  content: '★';
+  position: absolute;
+  top: 5rem;
+  left: 1.2rem;
+  font-size: 1.6rem;
+  color: rgba(222, 235, 255, 0.38);
+  z-index: -1;
+  pointer-events: none;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+body {
+  background: linear-gradient(180deg, #fff7f4 0%, #f7effd 100%);
+  background-image: radial-gradient(circle at 8% 8%, rgba(249, 227, 253, 0.42), transparent 12%),
+    radial-gradient(circle at 92% 14%, rgba(222, 236, 255, 0.35), transparent 14%),
+    radial-gradient(circle at 12% 92%, rgba(255, 245, 214, 0.28), transparent 16%),
+    radial-gradient(circle at 86% 88%, rgba(230, 229, 255, 0.32), transparent 14%);
+  background-repeat: no-repeat;
+}
+
+.page-shell {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(220, 188, 245, 0.35);
+  border-radius: 36px;
+  box-shadow: 0 36px 88px rgba(150, 105, 198, 0.09);
+}
+
+.page-shell::before {
+  content: '☁';
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  font-size: 3.8rem;
+  color: rgba(241, 232, 255, 0.3);
+  z-index: -1;
+  pointer-events: none;
+  transform: rotate(-5deg);
+}
+
+.page-shell::after {
+  content: '✿';
+  position: absolute;
+  right: 6%;
+  bottom: 8%;
+  font-size: 3.6rem;
+  color: rgba(225, 237, 255, 0.28);
+  opacity: 0.9;
+  pointer-events: none;
+  transform: rotate(-8deg);
+  z-index: -1;
+}
+
+.page-shell::before,
+.page-shell::after {
+  filter: blur(0.8px);
+}
+
+.page-shell .scribble-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(221, 176, 247, 0.28);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.page-shell .scribble-line {
+  position: absolute;
+  width: 80px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(209, 185, 255, 0.22);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.page-shell::before {
+  content: '☁';
+}
+
+@media (max-width: 768px) {
+  #app::before,
+  #app::after,
+  .page-shell::before {
+    display: none;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: 0.01em;
+  font-family: 'Segoe UI', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif;
+}
+
+h1 {
+  text-shadow: 0 2px 6px rgba(170, 126, 212, 0.08);
+}
+
+.page-header {
+  position: relative;
+  z-index: 1;
+}
+
+.page-header::after {
+  content: '';
+  position: absolute;
+  right: -10px;
+  top: 10px;
+  width: 90px;
+  height: 90px;
+  background: radial-gradient(circle, rgba(247, 220, 255, 0.8), transparent 55%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.page-header .page-badge {
+  background: rgba(232, 181, 255, 0.18);
+}
+
+p {
+  color: #6f5c88;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: block;
+  }
+
+  #app {
+    padding: 0 2rem;
+  }
+}
